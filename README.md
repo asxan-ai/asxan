@@ -10,7 +10,12 @@ ASXAN 关注生物营养、合成生物、营养生态、数智品牌与全球�
 
 ### 当前状态
 
-仓库正在初始化。首批具体项目会在完成安全、知识产权与发布审查后进入独立目录。
+仓库正在初始化。首批可公开复用的工作流已进入 [`skills/`](skills/) 目录，后续项目会在完成安全、知识产权与发布审查后进入独立目录。
+
+### 已发布
+
+- [`lark-asxan-meeting-sop`](skills/lark-asxan-meeting-sop/)：飞书会议排期、通知、提醒、待办优先 Handoff 与治理回写。
+- [`163`](skills/163/)：登录态 SaaS 中的人机协同企业研究流程，默认禁止外发和付费动作。
 
 ### 开源边界
 
@@ -39,7 +44,12 @@ ASXAN works across biological nutrition, synthetic biology, nutrition ecosystems
 
 ### Status
 
-This repository is being initialized. Projects will be added in dedicated directories after security, intellectual-property, and release review.
+This repository is being initialized. The first reusable workflows are available under [`skills/`](skills/). Additional projects will be added after security, intellectual-property, and release review.
+
+### Published
+
+- [`lark-asxan-meeting-sop`](skills/lark-asxan-meeting-sop/): Lark/Feishu scheduling, announcements, reminders, action-first handoff, and governance writeback.
+- [`163`](skills/163/): human-in-the-loop company research in a logged-in SaaS interface, with outbound and paid actions disabled by default.
 
 ### Public Boundary
 
