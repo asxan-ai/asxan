@@ -1,0 +1,4 @@
+interface:
+  display_name: "ASXAN Meeting SOP"
+  short_description: "ASXAN 飞书会议排期、通知、Handoff 与回写"
+  default_prompt: "Use $lark-asxan-meeting-sop to run an ASXAN meeting SOP or one selected module."

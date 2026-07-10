@@ -1,0 +1,4 @@
+interface:
+  display_name: "163 Business Research SOP"
+  short_description: "Logged-in SaaS company research with privacy and paid-action gates"
+  default_prompt: "Use $163 to run a bounded, human-in-the-loop company research workflow without outreach or paid actions."
